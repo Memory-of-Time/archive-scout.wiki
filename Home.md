@@ -1,8 +1,8 @@
 # Archive Scout Wiki
 
-**Archive Scout 1.0.2** is a cross-platform research workspace for indexing, downloading, scanning, reviewing, reconstructing, and analyzing public captures from the Internet Archive's Wayback Machine. The desktop GUI and automation CLI use the same durable SQLite project engine. Current project schema: **11**.
+**Archive Scout 1.2.3** is a cross-platform research workspace for indexing, downloading, scanning, reviewing, reconstructing, and analyzing public captures from the Internet Archive's Wayback Machine. The desktop GUI and automation CLI use the same durable SQLite project engine. Current project schema: **9**.
 
-This wiki documents the current v1.0.2 workflow. Version 1.0.2 keeps schema 11 and the v1.0.1 rate-limit/recovery behavior while improving cross-platform input outlines and making per-target settings remain effective through indexing, text acquisition, and scanning.
+This wiki documents the current v1.2.3 workflow.
 
 ## Start here
 
@@ -47,8 +47,8 @@ Archive Scout saves project state continuously enough for interrupted work to re
 
 ## Repository
 
-- [Archive Scout repository](https://github.com/DearStrike4940/archive-scout)
-- [Releases](https://github.com/DearStrike4940/archive-scout/releases)
-- [Issue tracker](https://github.com/DearStrike4940/archive-scout/issues)
+- [Archive Scout repository](https://github.com/Memory-of-Time/archive-scout)
+- [Releases](https://github.com/Memory-of-Time/archive-scout/releases)
+- [Issue tracker](https://github.com/Memory-of-Time/archive-scout/issues)
 
 > Archive Scout is intended for research involving publicly archived material. Respect applicable law, archive restrictions, site policies, privacy, and the context of sensitive historical material.
